@@ -2,6 +2,8 @@
 
 Sends firmware to a device over a bad Bluetooth link and always finishes with the exact image, or leaves the old firmware alone. Built with Flutter.
 
+**[Try the live demo](https://momagdy75.github.io/ota-courier/)** in your browser. Nothing to install.
+
 <img src="docs/update.png" width="300" alt="OTA Courier part way through an update after several reconnects">
 
 The device is simulated. Move the sliders during an update to add radio noise and disconnects.
